@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Pharmacy Department</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: url("download (1).jpeg");
+        background-size: cover;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-position: center;
+        scroll-behavior: smooth;
+    }
+
+    /* Floating Navigation Bar */
+    nav {
+        background: rgba(0, 128, 128, 0.9);
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 15px 0;
+        text-align: center;
+        z-index: 1000;
+        backdrop-filter: blur(5px);
+    }
+
+    nav a {
+        color: white;
+        margin: 0 20px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* Content Container */
+    .container {
+        margin: 120px auto 40px auto;
+        width: 92%;
+        background: rgba(255, 255, 255, 0.92);
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header {
+        text-align: center;
+        background: #008080;
+        padding: 20px;
+        color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    section {
+        margin-top: 35px;
+    }
+
+    /* Smooth Fade-in Animation */
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(40px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Images */
+    .img-section {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+    }
+
+    .img-section:hover {
+        transform: scale(1.03);
+    }
+
+    /* Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        background: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    th {
+        background: #008080;
+        color: white;
+        padding: 12px;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #ccc;
+    }
+
+    /* Video Styling */
+    iframe {
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    footer {
+        margin-top: 40px;
+        text-align: center;
+        color: white;
+        background: rgba(0,0,0,0.7);
+        padding: 12px;
+        border-radius: 8px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING NAVIGATION -->
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#roles">Roles</a>
+    <a href="#medicines">Medicines</a>
+    <a href="#media">Photos & Videos</a>
+    <a href="#contact">Contact</a>
+    <a href="heart.html">Heart Department</a>
+</nav>
+
+<div class="container">
+
+<header>
+    <h1>Apex Hospital Pharmacy Department</h1>
+</header>
+
+<section id="overview">
+    <h2>Overview</h2>
+    <p>
+        The <strong>Pharmacy Department</strong> ensures safe, effective, and reliable medication use 
+        within the hospital. Pharmacists collaborate with healthcare professionals to manage drug therapy 
+        and improve patient well-being.
+    </p>
+    <img src="download (2).jpeg" 
+         class="img-section" alt="Pharmacy Overview">
+</section>
+
+<section id="roles">
+    <h2>Main Roles of the Apex Pharmacy Department</h2>
+    <ul>
+        <li>Dispensing medications accurately</li>
+        <li>Providing patient counseling</li>
+        <li>Monitoring drug interactions</li>
+        <li>Ensuring medication safety</li>
+        <li>Maintaining medicine inventory</li>
+    </ul>
+
+    <img src="download (3).jpeg"
+         class="img-section" alt="Pharmacist working">
+</section>
+
+<section id="medicines">
+    <h2>Medicines and Their Importance</h2>
+    <p>Common hospital medicines and their uses are shown below:</p>
+
+    <table>
+        <tr>
+            <th>Medicine</th>
+            <th>Category</th>
+            <th>Use / Importance</th>
+        </tr>
+        <tr>
+            <td>Paracetamol</td>
+            <td>Pain Reliever</td>
+            <td>Reduces fever and mild pain.</td>
+        </tr>
+        <tr>
+            <td>Amoxicillin</td>
+            <td>Antibiotic</td>
+            <td>Treats bacterial infections.</td>
+        </tr>
+        <tr>
+            <td>Metformin</td>
+            <td>Antidiabetic</td>
+            <td>Controls blood sugar levels.</td>
+        </tr>
+        <tr>
+            <td>Ibuprofen</td>
+            <td>Anti-inflammatory</td>
+            <td>Reduces pain, swelling, and fever.</td>
+        </tr>
+        <tr>
+            <td>Omeprazole</td>
+            <td>Anti-ulcer</td>
+            <td>Treats acid reflux and ulcers.</td>
+        </tr>
+    </table>
+</section>
+
+<section id="media">
+    <h2>Photos & Videos</h2>
+
+    <h3>Pharmacy Images</h3>
+    <img src="download.jpeg"
+         class="img-section" alt="Medicine Shelves">
+
+    <h3>Educational Video</h3>
+    <p>Learn more about hospital pharmacy operations:</p>
+
+    <iframe width="100%" height="350"
+        src="gettyimages-1344027438-640_adpp.mp4"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>For more information, reach out to the hospital pharmacy:</p>
+    <address>
+        <strong>Email:</strong> Apexhospitalpharmacy@hospital.com<br>
+        <strong>Phone:</strong> +254 712 000 000
+    </address>
+</section>
+
+<footer>
+    <p>&copy; 2025 Apex Hospital Pharmacy Department — All Rights Reserved</p>
+</footer>
+
+</div>
+</body>
+</html>
